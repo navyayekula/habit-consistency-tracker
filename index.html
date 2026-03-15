@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Habit Consistency Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>Habit Consistency Tracker</h1>
+
+<div id="loginSection">
+
+<input type="text" id="username" placeholder="Enter your name">
+<button onclick="login()">Login</button>
+
+</div>
+
+<div id="app" style="display:none">
+
+<h2 id="welcome"></h2>
+
+<button onclick="toggleTheme()">Toggle Theme</button>
+
+<br><br>
+
+<input type="text" id="habitInput" placeholder="Enter a good habit">
+<button onclick="addHabit()">Add Habit</button>
+
+<button onclick="weeklyReport()">Weekly Report</button>
+
+<ul id="habitList"></ul>
+
+<h3>Habit Progress Analytics</h3>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
